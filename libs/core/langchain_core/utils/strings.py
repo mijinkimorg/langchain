@@ -13,12 +13,18 @@ def stringify_value(val: Any) -> str:
     Returns:
         The stringified value.
     """
+    # Strings are already in their final form, so return them unchanged to avoid
+    # adding surrounding quotes or extra whitespace.
     if isinstance(val, str):
         return val
+    # Dictionaries are rendered as "key: value" lines; the leading newline keeps
+    # the block visually separated from any preceding text.
     if isinstance(val, dict):
         return "\n" + stringify_dict(val)
+    # Lists are flattened by stringifying each element recursively, one per line.
     if isinstance(val, list):
         return "\n".join(stringify_value(v) for v in val)
+    # Fall back to the built-in str() for any other type (int, float, bool, ...).
     return str(val)
 
 
@@ -31,6 +37,9 @@ def stringify_dict(data: dict[Any, Any]) -> str:
     Returns:
         The stringified dictionary.
     """
+    # Render each entry as "key: value" followed by a newline, then concatenate.
+    # stringify_value handles nested dicts/lists so arbitrarily deep structures
+    # are supported.
     return "".join(f"{key}: {stringify_value(value)}\n" for key, value in data.items())
 
 
