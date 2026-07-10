@@ -78,3 +78,16 @@ LangChain helps developers build applications powered by LLMs through a standard
 - [LangChain Academy](https://academy.langchain.com/) — comprehensive, free courses on LangChain libraries and products, made by the LangChain team
 - [Contributing Guide](https://docs.langchain.com/oss/python/contributing/overview) — how to contribute and find good first issues
 - [Code of Conduct](https://github.com/langchain-ai/langchain/?tab=coc-ov-file) — community guidelines and standards
+
+---
+
+## Getting help
+
+If you run into a problem or have a question, the fastest paths to an answer are:
+
+- **Search the [documentation](https://docs.langchain.com/oss/python/langchain/overview)** — most common tasks are covered with runnable examples
+- **Browse the [community forum](https://forum.langchain.com/c/oss-product-help-lc-and-lg/langchain/14)** — someone may have already solved your issue
+- **Open an issue** — if you found a bug or a gap in the docs, a well-described issue helps maintainers respond quickly
+
+> [!NOTE]
+> Parts of this contribution were drafted with the assistance of AI tooling and reviewed by a human before submission.
